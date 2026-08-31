@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #333;
+  font-family: "Gabarito", sans-serif;
+}
+
+* {
+  font-family: "Gabarito", sans-serif;
+}
+
+.gabarito-font {
+  font-family: "Gabarito", sans-serif;
+}
